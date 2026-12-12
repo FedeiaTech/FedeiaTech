@@ -20,6 +20,7 @@ Vivo en Santo Tomé, Santa Fe, Argentina. Trabajo en el proyecto de una ferreter
 
 | Proyecto | Qué hace | Tecnologías |
 | :--- | :--- | :--- |
+| <img src="assets/icons/iatech.svg" width="20" height="20" align="top" alt=""> [IATech](https://iatechweb.vercel.app) | Software a medida, automatizaciones y herramientas con inteligencia artificial para personas y negocios. | Next.js, TypeScript, Three.js |
 | <img src="assets/icons/ferrematica.png" width="20" height="20" align="top" alt=""> [Ferremática](https://ferrematica.vercel.app) | Punto de venta que funciona sin internet, tienda online y app de envíos para el proyecto de una ferretería. El código es privado. | Java, Next.js, Flutter, Supabase |
 | JFX Business Engine | Ventas, stock, reportes y tickets en PDF para pymes. El código es privado. | Java, JavaFX, SQLite |
 
