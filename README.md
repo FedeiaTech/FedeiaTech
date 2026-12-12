@@ -8,7 +8,7 @@ Técnico en Programación (UTN). Desarrollo software para negocios, apps y video
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://fedeiatech.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fedeiacono/)
-[![IA Tech](https://img.shields.io/badge/IA_Tech-00a896?style=for-the-badge)](https://iatechweb.vercel.app)
+[![IATech](https://img.shields.io/badge/IATech-00a896?style=for-the-badge)](https://iatechweb.vercel.app)
 
 </div>
 
